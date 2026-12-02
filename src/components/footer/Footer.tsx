@@ -28,24 +28,24 @@ export default function Footer() {
     },
     {
       number: "02",
-      type: "OFFICE",
+      type: "CORPORATE OFFICE",
       city: "DELHI",
       lines: [
         "Jaina Tower-2,",
         "No. 306, Plot No. 6,",
         "District Center, Janakpuri,",
-        "New Delhi 110058"
+        "New Delhi-110058"
       ]
     },
     {
       number: "03",
-      type: "OFFICE",
+      type: "BRANCH OFFICE",
       city: "BENGALURU",
       lines: [
-        "Apartment 13, Diya Complex,",
+        "Building No 13, Diya Complex,",
         "Near Attibele Tollgate,",
         "Nanjundappa Layout, Anekal,",
-        "Bengaluru, Karnataka 562107"
+        "Attibele, Bengaluru, Karnataka-562107"
       ]
     }
   ];
@@ -78,13 +78,19 @@ export default function Footer() {
             variants={revealVariants}
             className="col-span-12 lg:col-span-8 flex flex-col gap-4"
           >
+            {/* Official Brand Logo */}
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/images/logo.png"
+              alt="Quickmas Integrated Logistics"
+              className="h-9 w-auto object-contain self-start mb-1"
+            />
             <h3 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-[1.05] uppercase">
               MOVING BUSINESS. <br />
               <span className="text-brand-orange">CONNECTING THE WORLD.</span>
             </h3>
             <p className="text-sm text-neutral-dark/70 max-w-xl leading-relaxed">
-              Integrated freight forwarding and supply chain solutions connecting businesses across
-              air, ocean, road, customs, warehousing, and final delivery.
+              Your reliable partner for comprehensive import and export logistics, ensuring seamless global trade.
             </p>
           </motion.div>
 
@@ -107,6 +113,13 @@ export default function Footer() {
               className="text-base sm:text-lg font-bold tracking-tight text-brand-navy hover:text-brand-orange transition-colors duration-300 relative group w-fit outline-none focus-ring"
             >
               <span>info@quickmaslogistics.com</span>
+              <span className="absolute bottom-0 left-0 w-0 h-[2px] bg-brand-orange transition-all duration-300 group-hover:w-full group-focus:w-full" />
+            </a>
+            <a
+              href="tel:+917348921796"
+              className="text-sm sm:text-base font-mono font-bold tracking-tight text-brand-navy/85 hover:text-brand-orange transition-colors duration-300 relative group w-fit outline-none focus-ring mt-1"
+            >
+              <span>+91 7348921796</span>
               <span className="absolute bottom-0 left-0 w-0 h-[2px] bg-brand-orange transition-all duration-300 group-hover:w-full group-focus:w-full" />
             </a>
           </motion.div>

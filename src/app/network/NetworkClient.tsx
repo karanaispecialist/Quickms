@@ -188,7 +188,7 @@ function GlobalReach() {
               Moving cargo internationally is rarely direct. True global connectivity depends on trusted logistics partnerships, strict compliance coordination, and local execution across differing borders, ports, and transport systems.
             </p>
             <p>
-              Quickmas coordinates international movements by collaborating with a pre-screened alliance of overseas agents and partners. This ecosystem provides localized coverage across 181+ countries, connecting air and ocean trade lanes seamlessly.
+              Quickmas coordinates international movements by collaborating with a pre-screened alliance of 15,000+ overseas partners and 179+ global agents. This ecosystem provides localized coverage worldwide, connecting air and ocean trade lanes seamlessly.
             </p>
             <p>
               Rather than maintaining proprietary depots worldwide, our strategy leverages specialized local expertise in each region. This approach supports faster customs coordination, efficient local drayage, and responsive tracking handlers.
@@ -222,19 +222,19 @@ function NetworkMapSection() {
 
   const stats = [
     {
-      value: "181+",
-      label: "COUNTRIES REACHED",
-      description: "CONNECTING THRU OUR GLOBAL AGENT NETWORK ACROSS MAJOR OCEAN LANES AND AIR CORRIDORS.",
+      value: "179+",
+      label: "GLOBAL AGENT NETWORK",
+      description: "CONNECTING THROUGH OUR GLOBAL AGENT NETWORK ACROSS MAJOR OCEAN LANES AND AIR CORRIDORS.",
     },
     {
-      value: "12,000+",
+      value: "15,000+",
       label: "OVERSEAS PARTNERS",
       description: "ALLIANCE OF GLOBAL CARRIER AGENTS INTEGRATING BORDER CLEARANCE AND FINAL ROAD TRANSIT.",
     },
     {
       value: "29+",
       label: "NETWORK LOCATIONS",
-      description: "REGIONAL OFFICES AND CHECKPOINTS COVERS INDIA'S MAIN TRADE HUBS, AIRPORTS AND SEAPORTS.",
+      description: "REGIONAL OFFICES AND CHECKPOINTS COVERING INDIA'S MAIN TRADE HUBS, AIRPORTS AND SEAPORTS.",
     },
   ];
 

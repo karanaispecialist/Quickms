@@ -4,7 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { ArrowUpRight, ArrowDown, Mail, MapPin, ChevronDown, CheckCircle2 } from "lucide-react";
+import { ArrowUpRight, ArrowDown, Mail, Phone, Clock, MapPin, ChevronDown, CheckCircle2 } from "lucide-react";
 import Navbar from "@/components/navigation/Navbar";
 import Footer from "@/components/footer/Footer";
 
@@ -150,7 +150,7 @@ function ContactOptions() {
       className="relative w-full bg-[#050816] text-white py-16 md:py-24 border-b border-white/5"
     >
       <div className="max-w-7xl mx-auto px-6 md:px-12">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
           {/* Direct Email */}
           <div className="flex items-start gap-4 border border-white/[0.06] rounded-[2px] p-8 bg-white/[0.01]">
             <Mail className="w-6 h-6 text-brand-orange shrink-0 mt-1" />
@@ -163,10 +163,45 @@ function ContactOptions() {
               </h3>
               <a
                 href="mailto:info@quickmaslogistics.com"
-                className="text-base font-bold text-neutral-light/75 hover:text-brand-orange transition-colors duration-300 focus-ring w-fit"
+                className="text-sm font-bold text-neutral-light/75 hover:text-brand-orange transition-colors duration-300 focus-ring w-fit break-all"
               >
                 info@quickmaslogistics.com
               </a>
+            </div>
+          </div>
+
+          {/* Direct Phone */}
+          <div className="flex items-start gap-4 border border-white/[0.06] rounded-[2px] p-8 bg-white/[0.01]">
+            <Phone className="w-6 h-6 text-brand-orange shrink-0 mt-1" />
+            <div className="flex flex-col gap-2">
+              <span className="font-mono text-[9px] tracking-widest text-brand-orange font-bold uppercase block">
+                Direct Phone
+              </span>
+              <h3 className="text-lg md:text-xl font-black uppercase text-white">
+                CALL OUR DESK
+              </h3>
+              <a
+                href="tel:+917348921796"
+                className="text-base font-mono font-bold text-neutral-light/75 hover:text-brand-orange transition-colors duration-300 focus-ring w-fit"
+              >
+                +91 7348921796
+              </a>
+            </div>
+          </div>
+
+          {/* Business Hours */}
+          <div className="flex items-start gap-4 border border-white/[0.06] rounded-[2px] p-8 bg-white/[0.01]">
+            <Clock className="w-6 h-6 text-brand-orange shrink-0 mt-1" />
+            <div className="flex flex-col gap-2">
+              <span className="font-mono text-[9px] tracking-widest text-brand-orange font-bold uppercase block">
+                Operating Hours
+              </span>
+              <h3 className="text-lg md:text-xl font-black uppercase text-white">
+                BUSINESS HOURS
+              </h3>
+              <p className="text-sm text-neutral-light/60 font-medium">
+                Mon - Fri, 9:00 AM - 6:00 PM
+              </p>
             </div>
           </div>
 
@@ -181,7 +216,7 @@ function ContactOptions() {
                 REGIONAL BRANCHES
               </h3>
               <p className="text-sm text-neutral-light/60 font-medium">
-                Varanasi (Registered) · Delhi · Bengaluru. Coordinate points connecting key Indian cargo hubs.
+                Varanasi (Registered) · Delhi (Corporate) · Bengaluru (Branch)
               </p>
             </div>
           </div>
@@ -480,24 +515,24 @@ function OfficeLocations() {
     },
     {
       number: "02",
-      type: "REGIONAL BRANCH OFFICE",
+      type: "CORPORATE OFFICE",
       city: "DELHI",
       lines: [
         "Jaina Tower-2,",
         "No. 306, Plot No. 6,",
         "District Center, Janakpuri,",
-        "New Delhi 110058"
+        "New Delhi-110058"
       ]
     },
     {
       number: "03",
-      type: "REGIONAL BRANCH OFFICE",
+      type: "BRANCH OFFICE",
       city: "BENGALURU",
       lines: [
-        "Apartment 13, Diya Complex,",
+        "Building No 13, Diya Complex,",
         "Near Attibele Tollgate,",
         "Nanjundappa Layout, Anekal,",
-        "Bengaluru, Karnataka 562107"
+        "Attibele, Bengaluru, Karnataka-562107"
       ]
     }
   ];

@@ -61,9 +61,8 @@ export default function GlobalNetworkSection() {
             className="col-span-12 lg:col-span-6 text-sm md:text-base text-neutral-muted leading-relaxed lg:pt-2 font-medium"
           >
             <p>
-              Through a strong international network of partners and agents, Quickmas connects
-              businesses to logistics solutions across 181+ countries while supporting efficient
-              execution through 29+ network locations across India.
+              Through a strong international network of 15,000+ overseas partners and 179+ global agents, Quickmas connects
+              businesses to seamless logistics solutions across worldwide markets and India&apos;s major trade hubs.
             </p>
           </motion.div>
         </div>

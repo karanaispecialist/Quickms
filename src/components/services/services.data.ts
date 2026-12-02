@@ -13,7 +13,7 @@ export const servicesData: Service[] = [
     id: "air-freight",
     number: "01",
     title: "Air Freight",
-    description: "Fast, secure, and reliable air cargo solutions for time-sensitive international shipments.",
+    description: "Fast and reliable air cargo solutions for time-sensitive shipments, ensuring quick delivery worldwide.",
     capabilities: [
       "Import & Export",
       "Global Air Cargo",
@@ -28,7 +28,7 @@ export const servicesData: Service[] = [
     id: "ocean-freight",
     number: "02",
     title: "Ocean Freight",
-    description: "Cost-effective international ocean freight solutions designed for both full and consolidated cargo.",
+    description: "Cost-effective sea freight services for full container loads (FCL) and less than container loads (LCL).",
     capabilities: [
       "FCL",
       "LCL",
@@ -44,7 +44,7 @@ export const servicesData: Service[] = [
     id: "customs-brokerage",
     number: "03",
     title: "Customs Brokerage",
-    description: "Efficient customs clearance and regulatory support designed to keep international cargo moving.",
+    description: "Hassle-free customs brokerage to ensure smooth and compliant import/export processes.",
     capabilities: [
       "Import Clearance",
       "Export Clearance",
@@ -59,7 +59,7 @@ export const servicesData: Service[] = [
     id: "warehousing-3pl",
     number: "04",
     title: "Warehousing & 3PL",
-    description: "Scalable warehousing and fulfilment solutions designed to improve inventory flow and distribution efficiency.",
+    description: "Secure storage and efficient distribution services to streamline your supply chain.",
     capabilities: [
       "Storage",
       "Inventory Control",
@@ -75,7 +75,7 @@ export const servicesData: Service[] = [
     id: "primary-transportation",
     number: "05",
     title: "Primary Transportation",
-    description: "Reliable domestic transportation connecting ports, airports, factories, warehouses, and distribution centres.",
+    description: "Efficient domestic and cross-border road transportation for all types of goods.",
     capabilities: [
       "Port Transportation",
       "Airport Transportation",
@@ -90,7 +90,7 @@ export const servicesData: Service[] = [
     id: "project-cargo",
     number: "06",
     title: "Project Cargo",
-    description: "Specialized logistics solutions for oversized, heavy-lift, complex, and high-value cargo.",
+    description: "Specialized handling and logistics for oversized, heavy, or complex project shipments.",
     capabilities: [
       "Route Surveys",
       "Heavy-Lift Cargo",

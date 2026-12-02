@@ -11,49 +11,40 @@ export interface Membership {
 }
 
 export const clientsData: Client[] = [
-  { name: "Microsoft", logo: "/images/clients/microsoft.jpg" },
-  { name: "Google", logo: "/images/clients/google.png" },
-  { name: "Amazon", logo: "/images/clients/amazon.jpg" },
-  { name: "Infosys", logo: "/images/clients/infosys.png" },
-  { name: "Wipro", logo: "/images/clients/wipro.png" },
-  { name: "TCS", logo: "/images/clients/tcs.jpg" },
-  { name: "Cognizant", logo: "/images/clients/cognizant.jpg" },
-  { name: "Accenture", logo: "/images/clients/accenture.png" },
-  { name: "HCLTech", logo: "/images/clients/hcltech.png" },
-  { name: "Tata Steel", logo: "/images/clients/tatasteel.jpg" },
-  { name: "Larsen & Toubro", logo: "/images/clients/lt.png" },
-  { name: "JSW Steel", logo: "/images/clients/jswsteel.png" },
-  { name: "BHEL", logo: "/images/clients/bhel.jpg" },
-  { name: "GMR Group", logo: "/images/clients/gmr.png" },
-  { name: "Reliance Industries", logo: "/images/clients/reliance.jpg" },
-  { name: "Adani Group", logo: "/images/clients/adani.png" },
-  { name: "Vedanta", logo: "/images/clients/vedanta.png" }
+  { name: "APS", logo: "/images/clients/valued/1.jpg" },
+  { name: "Jodhani Group", logo: "/images/clients/valued/2.jpg" },
+  { name: "NERI", logo: "/images/clients/valued/3.jpg" },
+  { name: "MA", logo: "/images/clients/valued/4.png" },
+  { name: "Hinduja", logo: "/images/clients/valued/5.png" },
+  { name: "Euler", logo: "/images/clients/valued/6.jpg" },
+  { name: "Triveni", logo: "/images/clients/valued/7.png" },
+  { name: "Ralson", logo: "/images/clients/valued/8.png" },
+  { name: "Avconexpo", logo: "/images/clients/valued/9.png" },
+  { name: "HCS Hydro Chem Solution", logo: "/images/clients/valued/10.jpg" },
+  { name: "HydroChem Solutions", logo: "/images/clients/valued/11.jpeg" },
+  { name: "APS India", logo: "/images/clients/valued/12.jpg" },
+  { name: "Kaapi Solutions", logo: "/images/clients/valued/13.png" },
+  { name: "Kingspan Jindal", logo: "/images/clients/valued/14.png" }
 ];
 
 export const membershipsData: Membership[] = [
   {
     number: "01",
-    name: "ISO 9001:2015",
-    logo: "/images/memberships/iso9001.png",
-    type: "Quality Management Standard"
+    name: "JCtrans",
+    logo: "/images/memberships/jctrans.jpg",
+    type: "Global Freight Forwarding Network"
   },
   {
     number: "02",
-    name: "ISO 14001:2015",
-    logo: "/images/memberships/iso14001.jpg",
-    type: "Environmental System Standard"
+    name: "MSME",
+    logo: "/images/memberships/msme.png",
+    type: "Ministry of Micro, Small & Medium Enterprises"
   },
   {
     number: "03",
-    name: "ISO 45001:2018",
-    logo: "/images/memberships/iso45001.png",
-    type: "Occupational Health & Safety"
-  },
-  {
-    number: "04",
-    name: "NASSCOM",
-    logo: "/images/memberships/nasscom.jpg",
-    type: "Member Association Certificate"
+    name: "Startup India",
+    logo: "/images/memberships/startupindia.png",
+    type: "DPIIT Recognized Startup"
   }
 ];
 

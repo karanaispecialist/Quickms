@@ -25,8 +25,8 @@ export default function NetworkMap({ activeStat }: NetworkMapProps) {
   ];
 
   // Map highlights based on active stat
-  // Stat 0: 181+ Countries (Global reach) -> global opacity high
-  // Stat 1: 12K+ Partners (Global routes) -> routes draw prominently
+  // Stat 0: 179+ Global Agent Network -> global opacity high
+  // Stat 1: 15K+ Overseas Partners (Global routes) -> routes draw prominently
   // Stat 2: 29+ Locations (India Hubs) -> India node pulses extra bright
   const globalOpacity = activeStat === 0 ? 1 : activeStat === 1 ? 0.8 : 0.6;
   const routeOpacity = activeStat === 1 ? 1 : activeStat === 0 ? 0.6 : 0.2;

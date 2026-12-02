@@ -20,7 +20,7 @@ export default function ClientLogos() {
   return (
     <div className="w-full mt-8">
       <div className="text-[10px] font-mono tracking-widest text-neutral-muted uppercase mb-6 select-none border-b border-neutral-200 pb-2">
-        <span>Trusted By Key Enterprises</span>
+        <span>Our Valued Clients</span>
       </div>
 
       <motion.div
@@ -28,11 +28,11 @@ export default function ClientLogos() {
         initial="hidden"
         whileInView="visible"
         viewport={{ once: true, margin: "-50px" }}
-        className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-6 border-t border-l border-neutral-200/60"
+        className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-7 border-t border-l border-neutral-200/60"
       >
         {clientsData.map((client) => (
           <motion.div
-            key={client.name}
+            key={client.logo}
             variants={itemVariants}
             className="aspect-[16/10] flex items-center justify-center p-6 border-r border-b border-neutral-200/60 bg-white hover:bg-neutral-light/20 transition-colors duration-300 relative group outline-none focus-ring"
             tabIndex={0}

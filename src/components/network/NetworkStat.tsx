@@ -14,12 +14,12 @@ interface NetworkStatProps {
 
 export const primaryStats: StatItem[] = [
   {
-    value: "181+",
-    label: "COUNTRIES REACHED",
-    sublabel: "CONNECTED THROUGH OUR GLOBAL AGENT NETWORK Across BORDERS AND TRANSIT MODES.",
+    value: "179+",
+    label: "GLOBAL AGENT NETWORK",
+    sublabel: "CONNECTED THROUGH OUR GLOBAL AGENT NETWORK ACROSS BORDERS AND TRANSIT MODES.",
   },
   {
-    value: "12K+",
+    value: "15K+",
     label: "OVERSEAS PARTNERS",
     sublabel: "ALLIANCE OF GLOBAL AGENTS COORDINATING AIR & OCEAN SHIPMENTS IN EVERY MAJOR LANE.",
   },

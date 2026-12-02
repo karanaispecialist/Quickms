@@ -5,7 +5,7 @@ import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 
 export const metadata: Metadata = generateSEOMetadata({
   title: "Global Logistics Network | Quickmas",
-  description: "Discover the international logistics network behind Quickmas, connecting 181+ countries through 12,000+ overseas partners and 29+ network locations.",
+  description: "Discover the international logistics network behind Quickmas, connecting global markets through 15,000+ overseas partners and 179+ global agents.",
   pathname: "/network",
 });
 

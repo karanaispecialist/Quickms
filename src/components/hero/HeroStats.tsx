@@ -5,19 +5,19 @@ import { motion } from "framer-motion";
 export default function HeroStats() {
   const stats = [
     {
-      label: "REGION OF COVERAGE",
-      value: "181+",
-      unit: "COUNTRIES",
+      label: "GLOBAL AGENT NETWORK",
+      value: "179+",
+      unit: "AGENTS",
     },
     {
       label: "GLOBAL NETWORK CAPACITY",
-      value: "12K+",
+      value: "15K+",
       unit: "OVERSEAS PARTNERS",
     },
     {
-      label: "REGIONAL HUBS (IN)",
-      value: "29+",
-      unit: "NETWORK LOCATIONS",
+      label: "CLIENT PORTFOLIO",
+      value: "50+",
+      unit: "HAPPY CLIENTS",
     },
   ];
 

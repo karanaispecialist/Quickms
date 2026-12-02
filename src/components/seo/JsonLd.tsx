@@ -3,7 +3,7 @@ import { SEO_CONFIG } from "@/lib/seo";
 
 // Reusable script tag injector
 interface SchemaProps {
-  schema: Record<string, any>;
+  schema: Record<string, unknown>;
 }
 
 export function SchemaJsonLd({ schema }: SchemaProps) {
@@ -34,6 +34,7 @@ export function OrganizationJsonLd() {
     },
     "contactPoint": {
       "@type": "ContactPoint",
+      "telephone": "+91-7348921796",
       "email": "info@quickmaslogistics.com",
       "contactType": "customer service",
       "availableLanguage": ["en"],
@@ -130,6 +131,7 @@ export function LocalBusinessJsonLd() {
     "name": SEO_CONFIG.companyName,
     "image": `${SEO_CONFIG.companyUrl}/images/og-image.jpg`,
     "url": SEO_CONFIG.companyUrl,
+    "telephone": "+91-7348921796",
     "email": "info@quickmaslogistics.com",
     "address": [
       {
@@ -153,7 +155,7 @@ export function LocalBusinessJsonLd() {
         "addressLocality": "Bengaluru",
         "addressRegion": "Karnataka",
         "postalCode": "562107",
-        "streetAddress": "Apartment 13, Diya Complex, Near Attibele Tollgate, Nanjundappa Layout, Anekal",
+        "streetAddress": "Building No 13, Diya Complex, Near Attibele Tollgate, Nanjundappa Layout, Anekal, Attibele",
         "addressCountry": "IN"
       }
     ]

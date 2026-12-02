@@ -3,7 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { ArrowRight, ArrowUpRight, ArrowDown, ShieldCheck } from "lucide-react";
+import { ArrowUpRight, ArrowDown, ShieldCheck } from "lucide-react";
 import Navbar from "@/components/navigation/Navbar";
 import Footer from "@/components/footer/Footer";
 import { membershipsData } from "@/components/trust/trust.data";
@@ -180,7 +180,7 @@ function CompanyStory() {
             </motion.h2>
           </div>
 
-          {/* Right Column — Editorial Narrative */}
+          {/* Right Column — Editorial Narrative + Vision & Mission */}
           <motion.div
             initial="hidden"
             whileInView="visible"
@@ -189,14 +189,34 @@ function CompanyStory() {
             className="col-span-12 lg:col-span-8 flex flex-col gap-8 text-sm md:text-base text-neutral-light/70 leading-relaxed font-medium"
           >
             <p>
-              Quickmas Integrated Logistics is a professional freight forwarding and supply chain solutions provider. We coordinate international cargo movements across major maritime lanes and airport corridors, bridging the gap between origins and destinations.
+              At <strong className="text-white font-black">Quickmas Integrated Logistics</strong>, we are dedicated to providing world-class import and export logistics services. With years of experience and a global network, we ensure your cargo moves efficiently, securely, and cost-effectively across borders.
             </p>
             <p>
-              Our services coordinate transport execution over every stage of the supply chain—encompassing air freight, ocean freight, road transportation, warehousing & 3PL, customs clearance, and specialized heavy-lift project cargo logistics.
+              Our commitment to excellence drives us to offer tailored solutions that meet the unique needs of each client. From small businesses to large corporations, we handle every shipment with precision and care, leveraging cutting-edge technology and a team of seasoned professionals.
             </p>
             <p>
-              We operate under a simple operational philosophy: <strong className="text-white font-black">bringing connected clarity to logistics complexity</strong>. Rather than offering isolated transit steps, we focus on coordinated end-to-end cargo movements designed to keep supply chains moving dependably.
+              We believe in building long-term relationships based on trust, transparency, and mutual success. Let us simplify your international trade operations.
             </p>
+
+            {/* Vision & Mission */}
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-6 border-t border-white/[0.08]">
+              <div className="border border-white/[0.06] rounded-[2px] p-6 bg-white/[0.02] flex flex-col gap-3">
+                <span className="font-mono text-[10px] tracking-[0.2em] text-brand-orange font-bold uppercase">
+                  Our Mission
+                </span>
+                <p className="text-xs md:text-sm text-neutral-light/70 leading-relaxed">
+                  At Quickmas Logistics, our mission is to create an innovative environment where clients can manage their supply chains effortlessly. We leverage cutting-edge technology to enhance service levels and optimize costs, while fostering a supportive atmosphere for our employees to grow both socially and spiritually.
+                </p>
+              </div>
+              <div className="border border-white/[0.06] rounded-[2px] p-6 bg-white/[0.02] flex flex-col gap-3">
+                <span className="font-mono text-[10px] tracking-[0.2em] text-brand-orange font-bold uppercase">
+                  Our Vision
+                </span>
+                <p className="text-xs md:text-sm text-neutral-light/70 leading-relaxed">
+                  Quickmas Logistics aims to empower global connectivity through seamless supply chain solutions. We envision becoming the preferred partner in the industry by continuously innovating and optimizing our services.
+                </p>
+              </div>
+            </div>
           </motion.div>
         </div>
       </div>
@@ -209,20 +229,28 @@ function CompanyStory() {
 function CompanyPhilosophy() {
   const philosophies = [
     {
-      title: "CUSTOMER-FIRST LOGISTICS",
-      description: "Designing solutions around the specific requirements of the businesses we serve, rather than forcing standard templates.",
+      title: "CUSTOMER FOCUS",
+      description: "We prioritize our clients' needs, ensuring exceptional service and satisfaction in every interaction.",
     },
     {
-      title: "INTEGRATED SUPPLY CHAINS",
-      description: "Connecting air, ocean, ground transport, customs clearance, and warehousing into a single coordinated ecosystem.",
+      title: "EFFICIENCY",
+      description: "We streamline processes and utilize advanced technology to deliver timely and cost-effective logistics solutions.",
     },
     {
-      title: "PRECISION EXECUTION",
-      description: "Approaching every shipment with detailed document management, regulatory alignment, and coordinate checkpoints.",
+      title: "INTEGRITY",
+      description: "We conduct our business with honesty and transparency, building trust with our clients and partners.",
     },
     {
-      title: "LONG-TERM PARTNERSHIPS",
-      description: "Focusing on consistent, dependable service that supports cargo safety, business trust, and ongoing supply chain health.",
+      title: "INNOVATION",
+      description: "We embrace change and continuously seek innovative solutions to enhance our services and operations.",
+    },
+    {
+      title: "COLLABORATION",
+      description: "We believe in teamwork and collaboration, both internally and with our clients, to achieve common goals.",
+    },
+    {
+      title: "SUSTAINABILITY",
+      description: "We are committed to sustainable practices that minimize our environmental impact and promote social responsibility.",
     },
   ];
 
@@ -243,7 +271,7 @@ function CompanyPhilosophy() {
               className="flex items-center gap-3 font-mono text-[10px] md:text-xs tracking-[0.25em] text-neutral-muted uppercase font-bold"
             >
               <span className="text-brand-orange">03 —</span>
-              <span>Philosophy</span>
+              <span>Core Values</span>
             </motion.div>
 
             <motion.h2
@@ -253,8 +281,8 @@ function CompanyPhilosophy() {
               variants={revealVariants}
               className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-[1] uppercase"
             >
-              HOW WE <br />
-              <span className="text-brand-orange">OPERATE.</span>
+              OUR CORE <br />
+              <span className="text-brand-orange">VALUES.</span>
             </motion.h2>
 
             <motion.p
@@ -312,14 +340,14 @@ function CompanyPhilosophy() {
 
 function CompanyNetwork() {
   const stats = [
-    { value: "181+", label: "COUNTRIES REACHED" },
-    { value: "12,000+", label: "OVERSEAS PARTNERS" },
+    { value: "179+", label: "GLOBAL AGENT NETWORK" },
+    { value: "15,000+", label: "OVERSEAS PARTNERS" },
     { value: "29+", label: "NETWORK LOCATIONS" },
-    { value: "35,000+", label: "SQ FT WAREHOUSING" },
-    { value: "3", label: "BRANCH OFFICES" },
-    { value: "50+", label: "ACTIVE CLIENTS" },
+    { value: "1,000+", label: "SQ FT WAREHOUSING" },
+    { value: "3", label: "OFFICE LOCATIONS" },
+    { value: "50+", label: "HAPPY CLIENTS" },
     { value: "7+ CRORE", label: "SALES VOLUME" },
-    { value: "15+", label: "LOGISTICS TEAM" },
+    { value: "15+", label: "EMPLOYEES" },
   ];
 
   return (
@@ -399,28 +427,28 @@ function CompanyNetwork() {
 function CompanyWhy() {
   const points = [
     {
-      title: "INTEGRATED LOGISTICS",
-      description: "Managing transit, customs compliance, and warehousing through a unified coordinate point.",
+      title: "GLOBAL NETWORK",
+      description: "Extensive network of partners and agents worldwide ensures seamless logistics operations across all continents.",
     },
     {
-      title: "MULTIMODAL COORDINATION",
-      description: "Synchronizing air, ocean, and ground transport nodes based on cargo timing requirements.",
+      title: "24/7 SUPPORT",
+      description: "Our dedicated customer support team is available around the clock to assist you with any queries or issues.",
     },
     {
-      title: "CUSTOMS BROKERAGE",
-      description: "Aligning import and export documentation with regulatory requirements to manage border clearance smoothly.",
+      title: "RELIABILITY & SECURITY",
+      description: "We prioritize the safety and timely delivery of your cargo with robust security measures and reliable processes.",
     },
     {
-      title: "WAREHOUSING & 3PL",
-      description: "Organizing pallet storage, order fulfillment, and distribution readiness to optimize inventory flow.",
+      title: "CUSTOMER-CENTRIC APPROACH",
+      description: "We tailor our solutions to your specific needs, providing personalized service and building lasting partnerships.",
     },
     {
-      title: "PROJECT CARGO",
-      description: "Planning physical route surveys and coordinate crane handling for oversized heavy-lift machinery.",
+      title: "ADVANCED TECHNOLOGY",
+      description: "Utilizing the latest logistics software for tracking, optimization, and transparent communication.",
     },
     {
-      title: "END-TO-END EXECUTION",
-      description: "Overseeing shipments from initial packaging discussion through port gateways to final delivery confirmation.",
+      title: "COST-EFFECTIVE SOLUTIONS",
+      description: "Optimized routes and efficient operations to provide competitive pricing without compromising on quality.",
     },
   ];
 

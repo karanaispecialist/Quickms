@@ -24,37 +24,37 @@ export const serviceItems: ServiceItem[] = [
     id: "01",
     title: "Air Freight",
     href: "/services/air-freight",
-    description: "Time-critical and customized global air transportation with reliable door-to-door transit times.",
+    description: "Fast and reliable air cargo solutions for time-sensitive shipments, ensuring quick delivery worldwide.",
   },
   {
     id: "02",
     title: "Ocean Freight",
     href: "/services/ocean-freight",
-    description: "Full Container Load (FCL) and Less than Container Load (LCL) shipping across all major trade lanes.",
+    description: "Cost-effective sea freight services for full container loads (FCL) and less than container loads (LCL).",
   },
   {
     id: "03",
     title: "Customs Brokerage",
     href: "/services/customs-brokerage",
-    description: "Efficient import and export customs clearance managed by experienced, certified compliance experts.",
+    description: "Hassle-free customs brokerage to ensure smooth and compliant import/export processes.",
   },
   {
     id: "04",
     title: "Warehousing & 3PL",
     href: "/services/warehousing-3pl",
-    description: "Scalable storage, inventory management, order fulfillment, and multi-user distribution centers.",
+    description: "Secure storage and efficient distribution services to streamline your supply chain.",
   },
   {
     id: "05",
     title: "Primary Transportation",
     href: "/services/primary-transportation",
-    description: "Robust domestic freight distribution, cross-border trucking, and multi-modal transport networks.",
+    description: "Efficient domestic and cross-border road transportation for all types of goods.",
   },
   {
     id: "06",
     title: "Project Cargo",
     href: "/services/project-cargo",
-    description: "Specialized logistics planning and execution for heavy-lift, out-of-gauge, and complex cargo.",
+    description: "Specialized handling and logistics for oversized, heavy, or complex project shipments.",
   },
 ];
 

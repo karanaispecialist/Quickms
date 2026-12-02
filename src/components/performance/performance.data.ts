@@ -27,11 +27,11 @@ export const performanceData: PerformanceCategory[] = [
   {
     number: "02",
     category: "Sea Freight",
-    value: "150+",
+    value: "75+",
     unit: "TEUs",
     breakdown: [
-      { label: "IMPORT", value: "100 TEUs" },
-      { label: "EXPORT", value: "50 TEUs" }
+      { label: "IMPORT", value: "60 TEUs" },
+      { label: "EXPORT", value: "15 TEUs" }
     ],
     description: "Ocean cargo consolidations and full container load operations across global trade lanes."
   },
@@ -60,11 +60,11 @@ export const performanceData: PerformanceCategory[] = [
   {
     number: "05",
     category: "Warehousing",
-    value: "35,000+",
+    value: "1,000+",
     unit: "SQ FT",
     breakdown: [
-      { label: "DELHI HUB", value: "ACTIVE STORAGE" },
-      { label: "FARIDABAD HUB", value: "3PL DISTRIBUTION" }
+      { label: "STORAGE", value: "SHORT & LONG TERM" },
+      { label: "FULFILLMENT", value: "INVENTORY & DISTRIBUTION" }
     ],
     description: "Scalable warehousing, inventory control, and fulfillment networks."
   }

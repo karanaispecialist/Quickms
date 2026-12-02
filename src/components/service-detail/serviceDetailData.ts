@@ -131,7 +131,7 @@ const airFreightData: ServiceDetailPageData = {
   explained: {
     label: "AIR CARGO SOLUTIONS",
     headline: ["MOVING CRITICAL CARGO", "WITH PRECISION."],
-    copy: "Air freight provides businesses with a reliable transportation option for shipments where timing, coordination, and global connectivity are important. Quickmas manages air cargo movements with support across documentation, coordination, customs processes, and delivery execution.",
+    copy: "Air freight is the fastest way to transport goods over long distances—ideal for high-value or time-sensitive shipments. With our extensive network of airlines and logistics partners, Quickmas offers competitive rates and handles everything from booking and documentation to customs clearance and delivery.",
     themes: [
       {
         title: "TIME",
@@ -308,7 +308,7 @@ const oceanFreightData: ServiceDetailPageData = {
   explained: {
     label: "OCEAN CARGO SOLUTIONS",
     headline: ["SCALING GLOBAL TRADE", "ACROSS OCEANS."],
-    copy: "Ocean freight provides businesses with cost-effective transportation options for shipping large volumes of goods across international trade lanes. Quickmas manages maritime shipments with coordinated FCL and LCL movements, carrier management, route planning, and customs support.",
+    copy: "We offer comprehensive ocean freight services, ensuring your cargo reaches its destination safely and efficiently. With our extensive network of shipping partners, our team manages all aspects of ocean shipping—including FCL (Full Container Load) and LCL (Less than Container Load), documentation, and customs clearance.",
     themes: [
       {
         title: "VOLUME",
@@ -458,12 +458,12 @@ const oceanFreightData: ServiceDetailPageData = {
     },
   },
   performance: {
-    total: "150+",
+    total: "75+",
     unit: "TEUs",
     label: "TOTAL SEA FREIGHT MOVEMENT",
     breakdown: [
-      { value: "100", label: "IMPORT" },
-      { value: "50", label: "EXPORT" },
+      { value: "60", label: "IMPORT" },
+      { value: "15", label: "EXPORT" },
     ],
   },
   relatedServices: [
@@ -503,7 +503,7 @@ const customsBrokerageData: ServiceDetailPageData = {
   explained: {
     label: "CUSTOMS BROKERAGE SOLUTIONS",
     headline: ["CLEARING COMPLEXITY", "KEEPING CARGO MOVING."],
-    copy: "Customs brokerage solutions support businesses by helping navigate the complexities of international trade regulations, customs clearance procedures, and necessary trade documentation. Quickmas coordinates import and export clearance processes with focus on compliance and accuracy.",
+    copy: "At Quickmas Integrated Logistics, we specialize in comprehensive customs clearance services so your goods move smoothly across borders. Our expert team handles documentation, tariff classification, duty calculations, and regulatory compliance for both import and export shipments by air, sea, or land.",
     themes: [
       {
         title: "COMPLIANCE",
@@ -683,7 +683,7 @@ const warehousing3plData: ServiceDetailPageData = {
   explained: {
     label: "WAREHOUSING & 3PL SOLUTIONS",
     headline: ["BEYOND STORAGE.", "CONNECTED FULFILMENT."],
-    copy: "Quickmas offers third-party logistics (3PL) solutions that integrate storage and inventory management directly into your supply chain. We coordinate inbound goods, order preparation, pick & pack processes, and outbound distribution to support complete operational flow.",
+    copy: "We provide comprehensive warehousing solutions equipped with modern technology and security systems for both short-term and long-term storage. Our strategically located facilities support inventory management, order fulfillment, pick & pack, labelling, and real-time tracking to enhance efficiency and reduce costs.",
     themes: [
       {
         title: "STORAGE",
@@ -834,7 +834,7 @@ const warehousing3plData: ServiceDetailPageData = {
     },
   },
   performance: {
-    total: "35,000+",
+    total: "1,000+",
     unit: "SQ FT",
     label: "WAREHOUSING CAPACITY",
     breakdown: [],
@@ -876,7 +876,7 @@ const primaryTransportationData: ServiceDetailPageData = {
   explained: {
     label: "PRIMARY TRANSPORTATION SOLUTIONS",
     headline: ["CONNECTING EVERY", "STAGE OF THE JOURNEY."],
-    copy: "Primary transportation acts as the operational bridge connecting key nodes in your supply chain. Quickmas coordinates inland transport movements between ports, airports, warehouses, factories, and distribution centres to help keep cargo moving seamlessly.",
+    copy: "Quickmas Integrated Logistics Pvt. Ltd. offers reliable and efficient road freight and primary transportation services, ensuring timely delivery across local and long-distance routes. With tailored solutions, real-time tracking, and dedicated customer support, we connect ports, airports, factories, and warehouses seamlessly.",
     themes: [
       {
         title: "RELIABILITY",
@@ -1063,7 +1063,7 @@ const projectCargoData: ServiceDetailPageData = {
   explained: {
     label: "SPECIALIZED LOGISTICS",
     headline: ["WHEN THE SHIPMENT", "IS COMPLEX,", "THE EXECUTION", "MUST BE PRECISE."],
-    copy: "Project cargo involves transporting heavy, oversized, or high-value cargo that requires customized logistics layouts. Quickmas manages complex cargo movements by coordinating route surveys, heavy-lift handling, customs clearance, and site deliveries.",
+    copy: "At Quickmas Integrated Logistics, we specialize in managing complex project cargo logistics for oversized and heavy shipments across construction, energy, and industrial sectors. Our team coordinates every phase—from route surveys and specialized heavy-lift equipment to customs clearance and on-site delivery—on time and within budget.",
     themes: [
       {
         title: "OVERSIZED",

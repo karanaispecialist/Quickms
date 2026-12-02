@@ -224,7 +224,7 @@ function IndustriesDirectory() {
       number: "02",
       name: "TECHNOLOGY & ELECTRONICS",
       description: "Managing supply chain connections for high-value tech hardware, server rack components, and telecommunication infrastructure.",
-      considerations: "Time-critical air shipping, high security handoffs, border customs clearance speed, and NASSCOM-standard IT logistics compliance.",
+      considerations: "Time-critical air shipping, high security handoffs, border customs clearance speed, and enterprise IT logistics compliance.",
       services: ["Air Freight", "Customs Brokerage", "Primary Transportation"],
     },
     {
@@ -560,7 +560,7 @@ function WhyQuickmas() {
     },
     {
       title: "INTERNATIONAL NETWORK",
-      description: "Reaching 181+ countries through our verified global partner network with local knowledge.",
+      description: "Reaching global markets through our 15,000+ overseas partners and 179+ global agent network with local knowledge.",
     },
     {
       title: "MULTIMODAL CAPABILITIES",
