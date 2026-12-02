@@ -683,7 +683,7 @@ const warehousing3plData: ServiceDetailPageData = {
   explained: {
     label: "WAREHOUSING & 3PL SOLUTIONS",
     headline: ["BEYOND STORAGE.", "CONNECTED FULFILMENT."],
-    copy: "We provide comprehensive warehousing solutions equipped with modern technology and security systems for both short-term and long-term storage. Our strategically located facilities support inventory management, order fulfillment, pick & pack, labelling, and real-time tracking to enhance efficiency and reduce costs.",
+    copy: "Our warehouse facilities across Delhi (15,000 Sq Ft), Faridabad (25,000 Sq Ft), and Ballabhgarh are designed to provide safe, organized, and efficient storage for businesses of all sizes. Whether you need short-term storage or long-term distribution support, we deliver professional warehousing and 3PL solutions with complete transparency and reliability.",
     themes: [
       {
         title: "STORAGE",
@@ -834,10 +834,13 @@ const warehousing3plData: ServiceDetailPageData = {
     },
   },
   performance: {
-    total: "1,000+",
+    total: "40,000+",
     unit: "SQ FT",
     label: "WAREHOUSING CAPACITY",
-    breakdown: [],
+    breakdown: [
+      { value: "15,000 SQ FT", label: "DELHI HUB" },
+      { value: "25,000 SQ FT", label: "FARIDABAD HUB" },
+    ],
   },
   relatedServices: [
     { title: "Air Freight", href: "/services/air-freight" },
@@ -1063,7 +1066,7 @@ const projectCargoData: ServiceDetailPageData = {
   explained: {
     label: "SPECIALIZED LOGISTICS",
     headline: ["WHEN THE SHIPMENT", "IS COMPLEX,", "THE EXECUTION", "MUST BE PRECISE."],
-    copy: "At Quickmas Integrated Logistics, we specialize in managing complex project cargo logistics for oversized and heavy shipments across construction, energy, and industrial sectors. Our team coordinates every phase—from route surveys and specialized heavy-lift equipment to customs clearance and on-site delivery—on time and within budget.",
+    copy: "At Quickmas Logistics, our Projects Division is dedicated to managing complex, oversized, and high-value cargo with precision and expertise. As a trusted logistics partner within the MAS Group & Direct Drive network, we specialize in end-to-end project cargo solutions across construction, renewable energy, infrastructure, and heavy engineering—covering multimodal transport, heavy-lift & ODC handling, route surveys, customs compliance, and on-site logistics management.",
     themes: [
       {
         title: "OVERSIZED",

@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { servicesData, servicesIntro } from "./services.data";
+import { servicesData, servicesIntro, valueAddedServices } from "./services.data";
 import ServiceIndex from "./ServiceIndex";
 import ServiceVisual from "./ServiceVisual";
 import ServiceDetails from "./ServiceDetails";
@@ -92,6 +92,40 @@ export default function ServicesSection() {
           </div>
 
         </div>
+
+        {/* 4. Value Added Services */}
+        <motion.div
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, margin: "-50px" }}
+          variants={revealVariants}
+          className="pt-12 border-t border-neutral-200 flex flex-col gap-6"
+        >
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <span className="font-mono text-[10px] md:text-xs tracking-[0.25em] text-neutral-muted uppercase font-bold">
+              [ VALUE ADDED SERVICES ]
+            </span>
+            <span className="font-mono text-[10px] tracking-widest text-brand-orange uppercase font-bold">
+              REGULATORY &amp; COMPLIANCE SUPPORT
+            </span>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+            {valueAddedServices.map((vas) => (
+              <div
+                key={vas.number}
+                className="flex flex-col justify-between gap-3 p-5 bg-[#F8FAFC] border border-neutral-200/80 rounded-[2px] hover:border-brand-orange/50 transition-colors duration-300"
+              >
+                <span className="font-mono text-[10px] font-bold tracking-widest text-brand-orange">
+                  {vas.number}
+                </span>
+                <span className="text-xs md:text-sm font-extrabold tracking-tight text-brand-navy uppercase leading-snug">
+                  {vas.title}
+                </span>
+              </div>
+            ))}
+          </div>
+        </motion.div>
 
       </div>
     </section>

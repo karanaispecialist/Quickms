@@ -3,11 +3,11 @@
 import { motion } from "framer-motion";
 
 export const secondaryStats = [
-  { value: "1,000+ SQ FT", label: "WAREHOUSING" },
+  { value: "40,000+ SQ FT", label: "WAREHOUSING" },
   { value: "03", label: "OFFICES" },
   { value: "50+", label: "HAPPY CLIENTS" },
   { value: "7+ CRORE", label: "SALES VOLUME" },
-  { value: "15+", label: "EMPLOYEES" },
+  { value: "18+", label: "EMPLOYEES" },
 ];
 
 export default function OperationalDataRail() {

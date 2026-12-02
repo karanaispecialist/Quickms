@@ -602,6 +602,56 @@ function OfficeLocations() {
             </div>
           ))}
         </div>
+
+        {/* Warehouse Locations */}
+        <div className="mt-16 pt-16 border-t border-white/[0.06]">
+          <div className="flex flex-col gap-2 mb-8">
+            <span className="font-mono text-[10px] tracking-[0.25em] text-brand-orange font-bold uppercase">
+              Storage &amp; Distribution Hubs
+            </span>
+            <h3 className="text-2xl sm:text-3xl font-black tracking-tight uppercase text-white">
+              WAREHOUSE <span className="text-brand-orange">LOCATIONS.</span>
+            </h3>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {[
+              {
+                number: "01",
+                type: "WAREHOUSE HUB",
+                city: "BALLABHGARH",
+                detail: "Quickmas Integrated Logistics Pvt Ltd - Ballabhgarh, Haryana, India",
+              },
+              {
+                number: "02",
+                type: "WAREHOUSE HUB · 25,000 SQ FT",
+                city: "FARIDABAD",
+                detail: "Quickmas Integrated Logistics Pvt Ltd - Faridabad, India",
+              },
+              {
+                number: "03",
+                type: "WAREHOUSE HUB · 15,000 SQ FT",
+                city: "DELHI",
+                detail: "Quickmas Integrated Logistics Pvt Ltd - Delhi, India",
+              },
+            ].map((hub, idx) => (
+              <div
+                key={idx}
+                className="flex flex-col border border-white/[0.06] rounded-[2px] p-8 bg-white/[0.01] select-none text-left"
+              >
+                <span className="font-mono text-xs text-brand-orange font-bold block mb-1">
+                  {hub.number} / {hub.type}
+                </span>
+                <h4 className="text-xl font-black tracking-tight uppercase text-white mb-4">
+                  {hub.city}
+                </h4>
+                <p className="text-xs text-neutral-light/55 leading-relaxed font-medium">
+                  {hub.detail}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
       </div>
     </section>
   );

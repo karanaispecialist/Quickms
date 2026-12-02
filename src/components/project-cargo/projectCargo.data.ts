@@ -46,7 +46,7 @@ export const projectCargoCapabilities: ProjectCargoCapability[] = [
 
 export const projectCargoIntro = {
   label: "07 — PROJECT CARGO",
-  secondaryLabel: "SPECIALIZED LOGISTICS",
+  secondaryLabel: "PROJECTS DIVISION — SPECIALIZED LOGISTICS SOLUTIONS",
   headline: "WHEN THE CARGO ISN'T STANDARD, NEITHER IS THE SOLUTION.",
-  copy: "From oversized and heavy-lift cargo to complex industrial movements, Quickmas plans and manages specialized logistics operations with precision—from route surveys and permits to equipment selection, customs support, and final execution."
+  copy: "At Quickmas Logistics, our Projects Division is dedicated to managing complex, oversized, and high-value cargo with precision and expertise. As a trusted logistics partner within the MAS Group & Direct Drive network, we specialize in end-to-end project cargo solutions across construction, renewable energy, infrastructure, and heavy engineering."
 };

@@ -111,3 +111,16 @@ export const servicesIntro = {
   headlineLine3: "ONE PARTNER.",
   description: "From international freight and customs clearance to warehousing, transportation, and complex project cargo, Quickmas connects every stage of the supply chain through one integrated logistics network."
 };
+
+export interface ValueAddedService {
+  number: string;
+  title: string;
+}
+
+export const valueAddedServices: ValueAddedService[] = [
+  { number: "01", title: "Duty Drawback Consultancy" },
+  { number: "02", title: "SEZ & Bonded Clearance" },
+  { number: "03", title: "SEZ & Bonded Warehouse Services" },
+  { number: "04", title: "EPR Certification" },
+  { number: "05", title: "BIS Certification" }
+];

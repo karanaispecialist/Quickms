@@ -20,11 +20,12 @@ export const clientsData: Client[] = [
   { name: "Triveni", logo: "/images/clients/valued/7.png" },
   { name: "Ralson", logo: "/images/clients/valued/8.png" },
   { name: "Avconexpo", logo: "/images/clients/valued/9.png" },
-  { name: "HCS Hydro Chem Solution", logo: "/images/clients/valued/10.jpg" },
   { name: "HydroChem Solutions", logo: "/images/clients/valued/11.jpeg" },
   { name: "APS India", logo: "/images/clients/valued/12.jpg" },
   { name: "Kaapi Solutions", logo: "/images/clients/valued/13.png" },
-  { name: "Kingspan Jindal", logo: "/images/clients/valued/14.png" }
+  { name: "Kingspan Jindal", logo: "/images/clients/valued/14.png" },
+  { name: "Livspace", logo: "/images/clients/valued/live.png" },
+  { name: "Netweb Technologies", logo: "/images/clients/valued/netweb.png" }
 ];
 
 export const membershipsData: Membership[] = [

@@ -60,13 +60,13 @@ export const performanceData: PerformanceCategory[] = [
   {
     number: "05",
     category: "Warehousing",
-    value: "1,000+",
+    value: "40,000+",
     unit: "SQ FT",
     breakdown: [
-      { label: "STORAGE", value: "SHORT & LONG TERM" },
-      { label: "FULFILLMENT", value: "INVENTORY & DISTRIBUTION" }
+      { label: "DELHI HUB", value: "15,000 SQ FT" },
+      { label: "FARIDABAD HUB", value: "25,000 SQ FT" }
     ],
-    description: "Scalable warehousing, inventory control, and fulfillment networks."
+    description: "Safe, organized, and efficient warehousing facilities for short-term storage and long-term distribution."
   }
 ];
 

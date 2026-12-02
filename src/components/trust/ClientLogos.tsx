@@ -28,7 +28,7 @@ export default function ClientLogos() {
         initial="hidden"
         whileInView="visible"
         viewport={{ once: true, margin: "-50px" }}
-        className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-7 border-t border-l border-neutral-200/60"
+        className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 border-t border-l border-neutral-200/60"
       >
         {clientsData.map((client) => (
           <motion.div

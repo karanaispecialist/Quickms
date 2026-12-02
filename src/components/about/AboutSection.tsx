@@ -135,10 +135,10 @@ export default function AboutSection() {
               className="flex flex-col gap-6"
             >
               <p>
-                At <strong>Quickmas Integrated Logistics</strong>, we are dedicated to providing world-class import and export logistics services. With years of experience and a global network, we ensure your cargo moves efficiently, securely, and cost-effectively across borders.
+                <strong>Quickmas Integrated Logistics</strong>, a proud member of the <strong>MAS Group</strong>, was established in 2022 in Bangalore as a dynamic, technology-focused organization offering end-to-end logistics services tailored to your unique needs.
               </p>
               <p>
-                Our commitment to excellence drives us to offer tailored solutions that meet the unique needs of each client. From small businesses to large corporations, we handle every shipment with precision and care, leveraging cutting-edge technology and a team of seasoned professionals.
+                Through our extensive global partner network and experienced local team, we deliver comprehensive, personalized supply chain solutions under one roof—simplifying logistics with efficiency and unwavering commitment.
               </p>
             </motion.div>
 

@@ -186,26 +186,37 @@ function CompanyStory() {
             whileInView="visible"
             viewport={{ once: true, margin: "-100px" }}
             variants={revealVariants}
-            className="col-span-12 lg:col-span-8 flex flex-col gap-8 text-sm md:text-base text-neutral-light/70 leading-relaxed font-medium"
+            className="col-span-12 lg:col-span-8 flex flex-col gap-6 text-sm md:text-base text-neutral-light/70 leading-relaxed font-medium"
           >
             <p>
-              At <strong className="text-white font-black">Quickmas Integrated Logistics</strong>, we are dedicated to providing world-class import and export logistics services. With years of experience and a global network, we ensure your cargo moves efficiently, securely, and cost-effectively across borders.
+              <strong className="text-white font-black">Your Trusted Partner in Complete Supply Chain Solutions:</strong>{" "}
+              Quickmas Logistics, a proud member of the MAS Group, offers end-to-end logistics services tailored to your unique needs.
             </p>
             <p>
-              Our commitment to excellence drives us to offer tailored solutions that meet the unique needs of each client. From small businesses to large corporations, we handle every shipment with precision and care, leveraging cutting-edge technology and a team of seasoned professionals.
+              <strong className="text-white font-black">Established in 2022, Driven by Innovation:</strong>{" "}
+              Based in Bangalore, we are a dynamic and technology-focused organization committed to modernizing your supply chain.
             </p>
             <p>
-              We believe in building long-term relationships based on trust, transparency, and mutual success. Let us simplify your international trade operations.
+              <strong className="text-white font-black">Global Reach, Local Expertise:</strong>{" "}
+              Through our extensive partner network, we provide seamless logistics solutions worldwide, backed by our experienced local team.
+            </p>
+            <p>
+              <strong className="text-white font-black">Simplifying Logistics, Delivering Excellence:</strong>{" "}
+              We specialize in providing comprehensive services under one roof, ensuring efficiency and exceptional customer support.
+            </p>
+            <p>
+              <strong className="text-white font-black">Personalized Solutions, Unwavering Commitment:</strong>{" "}
+              Our experienced professionals are dedicated to understanding your business and delivering customized logistics strategies with a focus on your satisfaction.
             </p>
 
             {/* Vision & Mission */}
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-6 border-t border-white/[0.08]">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-6 mt-2 border-t border-white/[0.08]">
               <div className="border border-white/[0.06] rounded-[2px] p-6 bg-white/[0.02] flex flex-col gap-3">
                 <span className="font-mono text-[10px] tracking-[0.2em] text-brand-orange font-bold uppercase">
                   Our Mission
                 </span>
                 <p className="text-xs md:text-sm text-neutral-light/70 leading-relaxed">
-                  At Quickmas Logistics, our mission is to create an innovative environment where clients can manage their supply chains effortlessly. We leverage cutting-edge technology to enhance service levels and optimize costs, while fostering a supportive atmosphere for our employees to grow both socially and spiritually.
+                  At Quickmas Integrated Logistics, our mission is to create an innovative environment where clients can manage their supply chains effortlessly. We leverage cutting-edge technology to enhance service levels and optimize costs, while fostering a supportive atmosphere for our employees to grow both socially and spiritually.
                 </p>
               </div>
               <div className="border border-white/[0.06] rounded-[2px] p-6 bg-white/[0.02] flex flex-col gap-3">
@@ -213,7 +224,7 @@ function CompanyStory() {
                   Our Vision
                 </span>
                 <p className="text-xs md:text-sm text-neutral-light/70 leading-relaxed">
-                  Quickmas Logistics aims to empower global connectivity through seamless supply chain solutions. We envision becoming the preferred partner in the industry by continuously innovating and optimizing our services.
+                  Quickmas Integrated Logistics aims to empower global connectivity through seamless supply chain solutions. We envision becoming the preferred partner in the industry by continuously innovating and optimizing our services.
                 </p>
               </div>
             </div>
@@ -343,11 +354,11 @@ function CompanyNetwork() {
     { value: "179+", label: "GLOBAL AGENT NETWORK" },
     { value: "15,000+", label: "OVERSEAS PARTNERS" },
     { value: "29+", label: "NETWORK LOCATIONS" },
-    { value: "1,000+", label: "SQ FT WAREHOUSING" },
+    { value: "40,000+", label: "SQ FT WAREHOUSING" },
     { value: "3", label: "OFFICE LOCATIONS" },
     { value: "50+", label: "HAPPY CLIENTS" },
     { value: "7+ CRORE", label: "SALES VOLUME" },
-    { value: "15+", label: "EMPLOYEES" },
+    { value: "18+", label: "EMPLOYEES" },
   ];
 
   return (
